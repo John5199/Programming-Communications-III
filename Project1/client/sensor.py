@@ -7,7 +7,7 @@ class SensorData:
     type: str
     value: float
 
-    def toStr(self):
+    def get_data(self):
         return {
             "timestamp": self.timestamp.strftime("%Y-%m-%d %H:%M:%S"),
             "type": self.type,
